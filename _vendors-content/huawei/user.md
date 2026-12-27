@@ -1,8 +1,8 @@
----
+adb shell /data/app/~~t6O0zrOz8Wtt3-TsOUwISg==/moe.shizuku.privileged.api-PEolBTonCRODot5Kg7KbBw==/lib/arm64/libshizuku.so---
 manufacturer:
     - huawei
 
----
+gh repo clone RikkaApps/Shizuku---
 
 
 ### Smart Tune-up
